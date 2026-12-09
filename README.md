@@ -1,10 +1,10 @@
 <div align="center">
 
-# Halo, saya PamanCode 👋
+# Hi, I'm PamanCode 👋
 
-Membangun aplikasi belajar gratis dan sistem internal yang dipakai sehari-hari.
+I build free learning apps and the internal systems teams rely on every day.
 
-**Bahasa**<br>
+**Languages**<br>
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -30,13 +30,13 @@ Membangun aplikasi belajar gratis dan sistem internal yang dipakai sehari-hari.
 
 </div>
 
-## 🚀 Proyek terbuka
+## 🚀 Open-source projects
 
-| Proyek | Isi | Demo |
+| Project | About | Demo |
 | --- | --- | --- |
-| 🪜 [**Tangga Ilmu**](https://github.com/pamancode/tanggailmu) | Aplikasi belajar gratis dari PAUD sampai Dewasa: bisa offline, tanpa iklan, tanpa pelacak | [Coba](https://pamancode.github.io/tanggailmu/) |
-| 🧪 [**ChemiGo**](https://github.com/pamancode/chemigo) | Belajar hukum dasar kimia SMA lewat lab 3D, eksperimen, dan 13 game | [Coba](https://pamancode.github.io/chemigo/) |
+| 🪜 [**Tangga Ilmu**](https://github.com/pamancode/tanggailmu) | Free learning app from preschool to adult learners: works offline, no ads, no trackers | [Try it](https://pamancode.github.io/tanggailmu/) |
+| 🧪 [**ChemiGo**](https://github.com/pamancode/chemigo) | Learn the basic laws of high-school chemistry through a 3D lab, experiments, and 13 games | [Try it](https://pamancode.github.io/chemigo/) |
 
-## 🛠️ Sehari-hari
+## 🛠️ Day to day
 
-Sebagian besar pekerjaan saya ada di repo privat: backend Rust dan Go, aplikasi Android, layanan yang berjalan di server sendiri, dan aplikasi web yang dipakai tim di lapangan.
+Most of my work lives in private repos: Rust and Go backends, Android apps, self-hosted services, and web apps used by teams in the field.
