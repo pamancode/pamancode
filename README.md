@@ -2,7 +2,7 @@
 
 # Hi, I'm PamanCode 👋
 
-I build business systems for multi-site retail operations — CCTV monitoring, network & attendance, and store devices — plus free learning apps.
+I build free learning apps and the internal systems teams rely on every day.
 
 **Languages**<br>
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
@@ -30,16 +30,6 @@ I build business systems for multi-site retail operations — CCTV monitoring, n
 
 </div>
 
-## 💼 Business systems
-
-Built for a retail chain with stores across the country. Code is private; happy to walk through it on request.
-
-| System | What it does | Stack |
-| --- | --- | --- |
-| 📹 **CCTV monitoring platform** | Live view and playback from every store's recorder in one web app, recorder health checks, and WhatsApp alerts when a site goes down | Rust · React · PostgreSQL · Docker |
-| 🌐 **Network & attendance dashboard** | One dashboard for Wi-Fi/network status at every location and fingerprint attendance devices, with installable mobile app | Go · React · SQLite · Docker |
-| 📱 **Store device browser** | Locked-down Android browser for handheld scanners and store phones: fixed work tabs, barcode scanning, site blocking, daily auto-wipe, deployed through MDM | Java · Android |
-
 ## 🚀 Open-source projects
 
 | Project | About | Demo |
@@ -47,6 +37,6 @@ Built for a retail chain with stores across the country. Code is private; happy 
 | 🪜 [**Tangga Ilmu**](https://github.com/pamancode/tanggailmu) | Free learning app from preschool to adult learners: works offline, no ads, no trackers | [Try it](https://pamancode.github.io/tanggailmu/) |
 | 🧪 [**ChemiGo**](https://github.com/pamancode/chemigo) | Learn the basic laws of high-school chemistry through a 3D lab, experiments, and 13 games | [Try it](https://pamancode.github.io/chemigo/) |
 
-## 🛠️ How I work
+## 🛠️ Day to day
 
-Self-hosted on Linux servers with Docker, automated tests and CI on every change, safe deploys with automatic rollback, and security reviews as routine.
+Most of my work lives in private repos: Rust and Go backends, Android apps, self-hosted services, and web apps used by teams in the field.
