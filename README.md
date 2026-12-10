@@ -2,7 +2,7 @@
 
 # Hi, I'm PamanCode 👋
 
-I build free learning apps and the internal systems teams rely on every day.
+Building anything useful — from free learning apps to the internal systems teams rely on every day.
 
 **Languages**<br>
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
